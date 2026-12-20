@@ -4,18 +4,18 @@
     "npm:@fontsource/roboto@^5.2.9": "5.2.9",
     "npm:@mdi/js@^7.4.47": "7.4.47",
     "npm:@types/node@^24.10.1": "24.10.4",
-    "npm:@vitejs/plugin-vue@^6.0.1": "6.0.3_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_vue@3.5.26__typescript@5.9.3_@types+node@24.10.4_typescript@5.9.3",
+    "npm:@vitejs/plugin-vue@^6.0.1": "6.0.3_vite@7.3.0_vue@3.5.26__typescript@7.1.2_typescript@7.1.2",
     "npm:@vue/tsconfig@~0.8.1": "0.8.1_typescript@5.9.3_vue@3.5.26__typescript@5.9.3",
-    "npm:typescript@~5.9.3": "5.9.3",
-    "npm:unplugin-fonts@^1.4.0": "1.4.0_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_@types+node@24.10.4",
-    "npm:vite-plugin-vuetify@^2.1.2": "2.1.2_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_vue@3.5.26__typescript@5.9.3_vuetify@3.11.5__typescript@5.9.3__vite-plugin-vuetify@2.1.2__vue@3.5.26___typescript@5.9.3__vite@7.3.0___@types+node@24.10.4___picomatch@4.0.3__@types+node@24.10.4_@types+node@24.10.4_typescript@5.9.3",
+    "npm:typescript@7.1": "7.1.2",
+    "npm:unplugin-fonts@^1.4.0": "1.4.0_vite@7.3.0_@types+node@24.10.4",
+    "npm:vite-plugin-vuetify@^2.1.2": "2.1.2_vite@7.3.0_vue@3.5.26__typescript@5.9.3_vuetify@3.11.5_typescript@7.1.2",
     "npm:vite@^7.2.4": "7.3.0_@types+node@24.10.4_picomatch@4.0.3",
     "npm:vue-i18n@^11.2.8": "11.2.8_vue@3.5.26__typescript@5.9.3_typescript@5.9.3",
     "npm:vue-router@^4.6.4": "4.6.4_vue@3.5.26__typescript@5.9.3_typescript@5.9.3",
-    "npm:vue-tsc@^3.1.4": "3.2.1_typescript@5.9.3",
+    "npm:vue-tsc@^3.1.4": "3.2.1_typescript@7.1.2",
     "npm:vue3-lottie@^3.3.1": "3.3.1_vue@3.5.26__typescript@5.9.3_typescript@5.9.3",
     "npm:vue@^3.5.24": "3.5.26_typescript@5.9.3",
-    "npm:vuetify@^3.11.5": "3.11.5_typescript@5.9.3_vite-plugin-vuetify@2.1.2__vite@7.3.0___@types+node@24.10.4___picomatch@4.0.3__vue@3.5.26___typescript@5.9.3__vuetify@3.11.5__@types+node@24.10.4__typescript@5.9.3_vue@3.5.26__typescript@5.9.3_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_@types+node@24.10.4"
+    "npm:vuetify@^3.11.5": "3.11.5_typescript@7.1.2_vite-plugin-vuetify@2.1.2_vue@3.5.26__typescript@5.9.3_vite@7.3.0"
   },
   "npm": {
     "@babel/helper-string-parser@7.27.1": {
@@ -333,12 +333,117 @@
         "undici-types"
       ]
     },
-    "@vitejs/plugin-vue@6.0.3_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_vue@3.5.26__typescript@5.9.3_@types+node@24.10.4_typescript@5.9.3": {
+    "@typescript/typescript-aix-ppc64@7.1.2": {
+      "integrity": "sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==",
+      "os": ["aix"],
+      "cpu": ["ppc64"]
+    },
+    "@typescript/typescript-android-arm64@7.1.2": {
+      "integrity": "sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==",
+      "os": ["android"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-darwin-arm64@7.1.2": {
+      "integrity": "sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==",
+      "os": ["darwin"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-darwin-x64@7.1.2": {
+      "integrity": "sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==",
+      "os": ["darwin"],
+      "cpu": ["x64"]
+    },
+    "@typescript/typescript-freebsd-arm64@7.1.2": {
+      "integrity": "sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==",
+      "os": ["freebsd"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-freebsd-x64@7.1.2": {
+      "integrity": "sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==",
+      "os": ["freebsd"],
+      "cpu": ["x64"]
+    },
+    "@typescript/typescript-linux-arm64@7.1.2": {
+      "integrity": "sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==",
+      "os": ["linux"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-linux-arm@7.1.2": {
+      "integrity": "sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==",
+      "os": ["linux"],
+      "cpu": ["arm"]
+    },
+    "@typescript/typescript-linux-loong64@7.1.2": {
+      "integrity": "sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==",
+      "os": ["linux"],
+      "cpu": ["loong64"]
+    },
+    "@typescript/typescript-linux-mips64el@7.1.2": {
+      "integrity": "sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==",
+      "os": ["linux"],
+      "cpu": ["mips64el"]
+    },
+    "@typescript/typescript-linux-ppc64@7.1.2": {
+      "integrity": "sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==",
+      "os": ["linux"],
+      "cpu": ["ppc64"]
+    },
+    "@typescript/typescript-linux-riscv64@7.1.2": {
+      "integrity": "sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==",
+      "os": ["linux"],
+      "cpu": ["riscv64"]
+    },
+    "@typescript/typescript-linux-s390x@7.1.2": {
+      "integrity": "sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==",
+      "os": ["linux"],
+      "cpu": ["s390x"]
+    },
+    "@typescript/typescript-linux-x64@7.1.2": {
+      "integrity": "sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==",
+      "os": ["linux"],
+      "cpu": ["x64"]
+    },
+    "@typescript/typescript-netbsd-arm64@7.1.2": {
+      "integrity": "sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==",
+      "os": ["netbsd"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-netbsd-x64@7.1.2": {
+      "integrity": "sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==",
+      "os": ["netbsd"],
+      "cpu": ["x64"]
+    },
+    "@typescript/typescript-openbsd-arm64@7.1.2": {
+      "integrity": "sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==",
+      "os": ["openbsd"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-openbsd-x64@7.1.2": {
+      "integrity": "sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==",
+      "os": ["openbsd"],
+      "cpu": ["x64"]
+    },
+    "@typescript/typescript-sunos-x64@7.1.2": {
+      "integrity": "sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==",
+      "os": ["sunos"],
+      "cpu": ["x64"]
+    },
+    "@typescript/typescript-win32-arm64@7.1.2": {
+      "integrity": "sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==",
+      "os": ["win32"],
+      "cpu": ["arm64"]
+    },
+    "@typescript/typescript-win32-x64@7.1.2": {
+      "integrity": "sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==",
+      "os": ["win32"],
+      "cpu": ["x64"]
+    },
+    "@vitejs/plugin-vue@6.0.3_vite@7.3.0_vue@3.5.26__typescript@7.1.2_typescript@7.1.2": {
       "integrity": "sha512-TlGPkLFLVOY3T7fZrwdvKpjprR3s4fxRln0ORDo1VQ7HHyxJwTlrjKU3kpVWTlaAjIEuCTokmjkZnr8Tpc925w==",
       "dependencies": [
         "@rolldown/pluginutils",
         "vite",
-        "vue"
+        "vue@3.5.26_typescript@7.1.2"
       ]
     },
     "@volar/language-core@2.4.27": {
@@ -438,7 +543,7 @@
       "dependencies": [
         "@vue/compiler-ssr",
         "@vue/shared",
-        "vue"
+        "vue@3.5.26_typescript@5.9.3"
       ]
     },
     "@vue/shared@3.5.26": {
@@ -447,19 +552,19 @@
     "@vue/tsconfig@0.8.1_typescript@5.9.3_vue@3.5.26__typescript@5.9.3": {
       "integrity": "sha512-aK7feIWPXFSUhsCP9PFqPyFOcz4ENkb8hZ2pneL6m2UjCkccvaOhC/5KCKluuBufvp2KzkbdA2W2pk20vLzu3g==",
       "dependencies": [
-        "typescript",
-        "vue"
+        "typescript@5.9.3",
+        "vue@3.5.26_typescript@5.9.3"
       ],
       "optionalPeers": [
-        "typescript",
-        "vue"
+        "typescript@5.9.3",
+        "vue@3.5.26_typescript@5.9.3"
       ]
     },
-    "@vuetify/loader-shared@2.1.1_vue@3.5.26__typescript@5.9.3_vuetify@3.11.5__typescript@5.9.3__vite-plugin-vuetify@2.1.2___vite@7.3.0____@types+node@24.10.4____picomatch@4.0.3___vue@3.5.26____typescript@5.9.3___vuetify@3.11.5___@types+node@24.10.4___typescript@5.9.3__vue@3.5.26___typescript@5.9.3__vite@7.3.0___@types+node@24.10.4___picomatch@4.0.3__@types+node@24.10.4_typescript@5.9.3_vite-plugin-vuetify@2.1.2__vite@7.3.0___@types+node@24.10.4___picomatch@4.0.3__vue@3.5.26___typescript@5.9.3__vuetify@3.11.5___typescript@5.9.3___vite-plugin-vuetify@2.1.2___vue@3.5.26____typescript@5.9.3___vite@7.3.0____@types+node@24.10.4____picomatch@4.0.3___@types+node@24.10.4__@types+node@24.10.4__typescript@5.9.3": {
+    "@vuetify/loader-shared@2.1.1_vue@3.5.26__typescript@5.9.3_vuetify@3.11.5__typescript@7.1.2__vite-plugin-vuetify@2.1.2__vue@3.5.26___typescript@5.9.3__vite@7.3.0_typescript@7.1.2_vite@7.3.0": {
       "integrity": "sha512-jSZTzTYaoiv8iwonFCVZQ0YYX/M+Uyl4ng+C4egMJT0Hcmh9gIxJL89qfZICDeo3g0IhqrvipW2FFKKRDMtVcA==",
       "dependencies": [
         "upath",
-        "vue",
+        "vue@3.5.26_typescript@5.9.3",
         "vuetify"
       ]
     },
@@ -697,10 +802,37 @@
       "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
       "bin": true
     },
+    "typescript@7.1.2": {
+      "integrity": "sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==",
+      "optionalDependencies": [
+        "@typescript/typescript-aix-ppc64",
+        "@typescript/typescript-android-arm64",
+        "@typescript/typescript-darwin-arm64",
+        "@typescript/typescript-darwin-x64",
+        "@typescript/typescript-freebsd-arm64",
+        "@typescript/typescript-freebsd-x64",
+        "@typescript/typescript-linux-arm",
+        "@typescript/typescript-linux-arm64",
+        "@typescript/typescript-linux-loong64",
+        "@typescript/typescript-linux-mips64el",
+        "@typescript/typescript-linux-ppc64",
+        "@typescript/typescript-linux-riscv64",
+        "@typescript/typescript-linux-s390x",
+        "@typescript/typescript-linux-x64",
+        "@typescript/typescript-netbsd-arm64",
+        "@typescript/typescript-netbsd-x64",
+        "@typescript/typescript-openbsd-arm64",
+        "@typescript/typescript-openbsd-x64",
+        "@typescript/typescript-sunos-x64",
+        "@typescript/typescript-win32-arm64",
+        "@typescript/typescript-win32-x64"
+      ],
+      "bin": true
+    },
     "undici-types@7.16.0": {
       "integrity": "sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw=="
     },
-    "unplugin-fonts@1.4.0_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_@types+node@24.10.4": {
+    "unplugin-fonts@1.4.0_vite@7.3.0_@types+node@24.10.4": {
       "integrity": "sha512-TIJqr5rSlK/+3oL5nnrrEJ+Ty2taQ/bTJY1C5abYnksl553Q3HoHVqS4pnRLDkwpZq8AYqywib3kEVvHH+CtRQ==",
       "dependencies": [
         "fast-glob",
@@ -719,14 +851,14 @@
     "upath@2.0.1": {
       "integrity": "sha512-1uEe95xksV1O0CYKXo8vQvN1JEbtJp7lb7C5U9HMsIp6IVwntkH/oNUzyVNQSd4S1sYk2FpSSW44FqMc8qee5w=="
     },
-    "vite-plugin-vuetify@2.1.2_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_vue@3.5.26__typescript@5.9.3_vuetify@3.11.5__typescript@5.9.3__vite-plugin-vuetify@2.1.2__vue@3.5.26___typescript@5.9.3__vite@7.3.0___@types+node@24.10.4___picomatch@4.0.3__@types+node@24.10.4_@types+node@24.10.4_typescript@5.9.3": {
+    "vite-plugin-vuetify@2.1.2_vite@7.3.0_vue@3.5.26__typescript@5.9.3_vuetify@3.11.5_typescript@7.1.2": {
       "integrity": "sha512-I/wd6QS+DO6lHmuGoi1UTyvvBTQ2KDzQZ9oowJQEJ6OcjWfJnscYXx2ptm6S7fJSASuZT8jGRBL3LV4oS3LpaA==",
       "dependencies": [
         "@vuetify/loader-shared",
         "debug",
         "upath",
         "vite",
-        "vue",
+        "vue@3.5.26_typescript@5.9.3",
         "vuetify"
       ]
     },
@@ -758,22 +890,22 @@
         "@intlify/core-base",
         "@intlify/shared",
         "@vue/devtools-api",
-        "vue"
+        "vue@3.5.26_typescript@5.9.3"
       ]
     },
     "vue-router@4.6.4_vue@3.5.26__typescript@5.9.3_typescript@5.9.3": {
       "integrity": "sha512-Hz9q5sa33Yhduglwz6g9skT8OBPii+4bFn88w6J+J4MfEo4KRRpmiNG/hHHkdbRFlLBOqxN8y8gf2Fb0MTUgVg==",
       "dependencies": [
         "@vue/devtools-api",
-        "vue"
+        "vue@3.5.26_typescript@5.9.3"
       ]
     },
-    "vue-tsc@3.2.1_typescript@5.9.3": {
+    "vue-tsc@3.2.1_typescript@7.1.2": {
       "integrity": "sha512-I23Rk8dkQfmcSbxDO0dmg9ioMLjKA1pjlU3Lz6Jfk2pMGu3Uryu9810XkcZH24IzPbhzPCnkKo2rEMRX0skSrw==",
       "dependencies": [
         "@volar/typescript",
         "@vue/language-core",
-        "typescript"
+        "typescript@7.1.2"
       ],
       "bin": true
     },
@@ -783,7 +915,7 @@
         "fast-deep-equal",
         "klona",
         "lottie-web",
-        "vue"
+        "vue@3.5.26_typescript@5.9.3"
       ]
     },
     "vue@3.5.26_typescript@5.9.3": {
@@ -794,21 +926,35 @@
         "@vue/runtime-dom",
         "@vue/server-renderer",
         "@vue/shared",
-        "typescript"
+        "typescript@5.9.3"
       ],
       "optionalPeers": [
-        "typescript"
+        "typescript@5.9.3"
       ]
     },
-    "vuetify@3.11.5_typescript@5.9.3_vite-plugin-vuetify@2.1.2__vite@7.3.0___@types+node@24.10.4___picomatch@4.0.3__vue@3.5.26___typescript@5.9.3__vuetify@3.11.5__@types+node@24.10.4__typescript@5.9.3_vue@3.5.26__typescript@5.9.3_vite@7.3.0__@types+node@24.10.4__picomatch@4.0.3_@types+node@24.10.4": {
-      "integrity": "sha512-DAS3M2w3ycZBBwRHVMzHCkxoLodzgH5YFAKPRQtm/C0WsOn+InZl3Erccpp+N+c7TD3uPoo3Xi+ve0ebRlo7Yw==",
+    "vue@3.5.26_typescript@7.1.2": {
+      "integrity": "sha512-SJ/NTccVyAoNUJmkM9KUqPcYlY+u8OVL1X5EW9RIs3ch5H2uERxyyIUI4MRxVCSOiEcupX9xNGde1tL9ZKpimA==",
       "dependencies": [
-        "typescript",
-        "vite-plugin-vuetify",
-        "vue"
+        "@vue/compiler-dom",
+        "@vue/compiler-sfc",
+        "@vue/runtime-dom",
+        "@vue/server-renderer",
+        "@vue/shared",
+        "typescript@7.1.2"
       ],
       "optionalPeers": [
-        "typescript",
+        "typescript@7.1.2"
+      ]
+    },
+    "vuetify@3.11.5_typescript@7.1.2_vite-plugin-vuetify@2.1.2_vue@3.5.26__typescript@5.9.3_vite@7.3.0": {
+      "integrity": "sha512-DAS3M2w3ycZBBwRHVMzHCkxoLodzgH5YFAKPRQtm/C0WsOn+InZl3Erccpp+N+c7TD3uPoo3Xi+ve0ebRlo7Yw==",
+      "dependencies": [
+        "typescript@7.1.2",
+        "vite-plugin-vuetify",
+        "vue@3.5.26_typescript@5.9.3"
+      ],
+      "optionalPeers": [
+        "typescript@7.1.2",
         "vite-plugin-vuetify"
       ]
     },
@@ -824,7 +970,7 @@
         "npm:@types/node@^24.10.1",
         "npm:@vitejs/plugin-vue@^6.0.1",
         "npm:@vue/tsconfig@~0.8.1",
-        "npm:typescript@~5.9.3",
+        "npm:typescript@7.1",
         "npm:unplugin-fonts@^1.4.0",
         "npm:vite-plugin-vuetify@^2.1.2",
         "npm:vite@^7.2.4",
